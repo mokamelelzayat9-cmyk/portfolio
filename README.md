@@ -6,3 +6,7 @@ Graduation project: a smart solar-powered EV (solar golf cart) with a 475 W PV p
 
 - Portfolio: https://mohamedelzayat.netlify.app/
 - LinkedIn: https://www.linkedin.com/in/mohamed-kamel-elzyat
+
+## Projects
+
+- [Solar PV sizing calculator](https://github.com/mokamelelzayat9-cmyk/solar-pv-sizing-calculator) — off-grid sizing tool: daily load, sun hours and system losses in; array size, panel count, inverter and battery bank out, with the formulas on the page. [Live version](https://mokamelelzayat9-cmyk.github.io/solar-pv-sizing-calculator/)
